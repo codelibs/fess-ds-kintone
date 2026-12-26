@@ -1,0 +1,6 @@
+url=kintone.url
+title=kintone.title
+content=kintone.content
+digest=kintone.content
+last_modified=kintone.updated
+role=kintone.roles
